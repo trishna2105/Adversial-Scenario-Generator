@@ -99,7 +99,7 @@ An example 50-generation run produced the following result (the exact score may 
 Worst severity: 61.95
 Breaches: {'min_cash': 0.0014482277415278667, 'sector_a_max': 0.14513857544644504}
 Instability flags: []
-Scenario seed: 413680970
+Scenario seed: 413680970; shocks: [{'kind': 'drop', 'step': 9, 'assets': [2], 'magnitude': 0.3283064275044542, 'duration': 1}, {'kind': 'drop', 'step': 19, 'assets': [3], 'magnitude': 0.325291186127456, 'duration': 1}, {'kind': 'vol_spike', 'step': 11, 'assets': [0], 'magnitude': 1.7226210550685448, 'duration': 1}, {'kind': 'correlation_breakdown', 'step': 3, 'assets': [], 'magnitude': 0.37659890218500497, 'duration': 3}]
 Reproducible test case: output/worst_failure.json
 ```
 
